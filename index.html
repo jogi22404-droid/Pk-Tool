@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PK Tool - YouTube Video Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">PK Tool</div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="apps-icon" id="appsIcon"><i class="fas fa-th"></i></div>
+    </header>
+
+    <nav class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><i class="fas fa-user-plus"></i> <a href="#" id="signupBtn">Sign Up (ID Banaye)</a></li>
+            <li><i class="fas fa-sign-in-alt"></i> <a href="#" id="loginBtn">Login</a></li>
+            <li><i class="fas fa-sign-out-alt"></i> <a href="#" id="logoutBtn">Logout</a></li>
+            <li><i class="fas fa-cog"></i> Settings</li>
+        </ul>
+    </nav>
+
+    <div class="apps-dropdown" id="appsDropdown">
+        <h4>PK Tools</h4>
+        <ul>
+            <li>YouTube Analyzer</li>
+            <li>More Coming Soon!</li>
+        </ul>
+    </div>
+
+    <main>
+        <div class="container">
+            <div class="hero">
+                <h1>YouTube Video ki Puri Jankari Paaye!</h1>
+                <p>URL daale aur Title, Description, Tags, Views sab <strong>copy</strong> kare!</p>
+                <div class="input-group">
+                    <input type="url" id="videoUrl" placeholder="https://www.youtube.com/watch?v=... yaha paste kare" required>
+                    <button id="analyzeBtn"><i class="fas fa-search"></i> Analyze Karo!</button>
+                </div>
+            </div>
+
+            <!-- Login & Signup Modals -->
+            <div class="login-modal" id="loginModal">
+                <div class="modal-content">
+                    <span class="close">×</span>
+                    <h2>Login</h2>
+                    <input type="text" id="loginUser" placeholder="Username">
+                    <input type="password" id="loginPass" placeholder="Password">
+                    <button id="loginSubmit">Login Karo</button>
+                </div>
+            </div>
+
+            <div class="signup-modal" id="signupModal">
+                <div class="modal-content">
+                    <span class="close">×</span>
+                    <h2>Sign Up</h2>
+                    <input type="text" id="signupUser" placeholder="Naya Username">
+                    <input type="password" id="signupPass" placeholder="Password">
+                    <button id="signupSubmit">ID Banaye</button>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <section class="results" id="results">
+                <!-- Yaha copy buttons ke saath info dikhegi -->
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
