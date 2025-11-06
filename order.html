@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Your Order</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <h1 class="logo">ThumbCraft</h1>
+            <ul class="nav-links">
+
+                <!-- ✅ Final Navigation -->
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">category</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <section class="order-form">
+        <h2>Order Your Thumbnail</h2>
+
+        <form id="orderForm">
+
+            <input type="text" id="title" placeholder="Thumbnail Title" required>
+
+            <!-- ✅ Colorful Style Selector -->
+            <select id="style" class="colorful-select" required>
+                <option value="">Select Style</option>
+                <option value="Gaming">Gaming</option>
+                <option value="Vlog">Vlog</option>
+                <option value="Tech">Tech</option>
+                <option value="Gaming">Music</option>
+                <option value="Vlog">Education</option>
+                <option value="Tech">Meena Song</option>
+            </select>
+
+            <!-- ✅ NEW: Pricing Selection Box -->
+            <select id="pricing" required>
+                <option value="">Select Pricing</option>
+                <option value="Basic - ₹50">Basic - ₹50</option>
+                <option value="Advanced - ₹100">Advanced - ₹100</option>
+                <option value="Pro - ₹150">Pro - ₹150</option>
+            </select>
+
+            <textarea id="instructions" placeholder="Extra Instructions"></textarea>
+
+            <button type="submit" class="btn-primary">Submit on WhatsApp</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 ThumbCraft. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

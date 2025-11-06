@@ -1,79 +1,89 @@
+<!-- index.html -->
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PK Tool - YouTube Video Analyzer</title>
-    <link rel="stylesheet" href="style.css">
+    <title>YouTube Thumbnail Order - Home</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <header>
-        <div class="logo">PK Tool</div>
-        <div class="hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-        <div class="apps-icon" id="appsIcon"><i class="fas fa-th"></i></div>
-    </header>
+    <link rel="stylesheet" href="style.css">
+    
+   <style>
+    .marquee-box {
+        width: 100%;
+        background: linear-gradient(90deg, #ff6a00, #ff0080);
+        padding: 10px 0;
+        overflow: hidden;
+        white-space: nowrap;
+    }
 
-    <nav class="mobile-menu" id="mobileMenu">
-        <ul>
-            <li><i class="fas fa-user-plus"></i> <a href="#" id="signupBtn">Sign Up (ID Banaye)</a></li>
-            <li><i class="fas fa-sign-in-alt"></i> <a href="#" id="loginBtn">Login</a></li>
-            <li><i class="fas fa-sign-out-alt"></i> <a href="#" id="logoutBtn">Logout</a></li>
-            <li><i class="fas fa-cog"></i> Settings</li>
-        </ul>
+    .marquee-inner {
+        display: inline-block;
+        padding-right: 100%; /* ✅ Smooth entry ke liye space */
+        animation: marquee 20s linear infinite;
+    }
+
+    .marquee-text {
+        font-size: 18px;
+        font-weight: 700;
+        color: #141313;
+        display: inline-block;
+    }
+
+    /* ✅ Right → Left perfect motion */
+    @keyframes marquee {
+        0%   { transform: translateX(100%); }
+        100% { transform: translateX(-100%); }
+    }
+</style>
+
+
+    
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <h1 class="logo">ThumbCraft</h1>
+            <ul class="nav-links">
+
+                <!-- ✅ Final Navigation Order -->
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">category</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+        </div>
     </nav>
 
-    <div class="apps-dropdown" id="appsDropdown">
-        <h4>PK Tools</h4>
-        <ul>
-            <li>YouTube Analyzer</li>
-            <li>More Coming Soon!</li>
-        </ul>
-    </div>
-
-    <main>
-        <div class="container">
-            <div class="hero">
-                <h1>YouTube Video ki Puri Jankari Paaye!</h1>
-                <p>URL daale aur Title, Description, Tags, Views sab <strong>copy</strong> kare!</p>
-                <div class="input-group">
-                    <input type="url" id="videoUrl" placeholder="https://www.youtube.com/watch?v=... yaha paste kare" required>
-                    <button id="analyzeBtn"><i class="fas fa-search"></i> Analyze Karo!</button>
-                </div>
-            </div>
-
-            <!-- Login & Signup Modals -->
-            <div class="login-modal" id="loginModal">
-                <div class="modal-content">
-                    <span class="close">×</span>
-                    <h2>Login</h2>
-                    <input type="text" id="loginUser" placeholder="Username">
-                    <input type="password" id="loginPass" placeholder="Password">
-                    <button id="loginSubmit">Login Karo</button>
-                </div>
-            </div>
-
-            <div class="signup-modal" id="signupModal">
-                <div class="modal-content">
-                    <span class="close">×</span>
-                    <h2>Sign Up</h2>
-                    <input type="text" id="signupUser" placeholder="Naya Username">
-                    <input type="password" id="signupPass" placeholder="Password">
-                    <button id="signupSubmit">ID Banaye</button>
-                </div>
-            </div>
-
-            <!-- Results Section -->
-            <section class="results" id="results">
-                <!-- Yaha copy buttons ke saath info dikhegi -->
-            </section>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to ThumbCraft</h1>
+            <p>Get stunning, custom YouTube thumbnails that boost your views!</p>
+            <a href="portfolio.html" class="btn-primary">order</a>
         </div>
-    </main>
+    </section>
+
+    <!-- ✅ Moving Welcome Text -->
+    <div class="marquee-box">
+    <div class="marquee-inner">
+        <span class="marquee-text">🙏 आप का स्वागत है हमारी इस थंबनेल क्राफ्ट वेबसाइट में 🙏 {Welcome to our thumbnail craft website}🙏</span>
+    </div>
+</div>
+
+
+    <footer>
+        <p>&copy; 2025 ThumbCraft. All rights reserved.</p>
+        <a href="https://wa.me/919587334371?text=Hello! I want a thumbnail." class="footer-whatsapp">Order via WhatsApp</a>
+    </footer>
+
+    <div class="whatsapp-float">
+        <a href="https://wa.me/919587334371?text=Hello! I want a thumbnail.">
+            <img src="https://img.icons8.com/color/48/000000/whatsapp.png" alt="WhatsApp">
+        </a>
+    </div>
 
     <script src="script.js"></script>
 </body>
